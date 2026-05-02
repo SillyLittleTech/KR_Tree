@@ -3,6 +3,10 @@
 Branching Tree website @sillylittle.tech and Redirect tool @kiya.party
 # KR_Tree (template)
 
+> [!TIP]
+> If you are looking for a dynamic short link generator you may like Plummer
+> See https://github.com/sillylittletech/Plummer
+
 A tiny, static link-tree + redirect template intended to be forked and customized.
 
 Overview
